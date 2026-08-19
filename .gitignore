@@ -1,0 +1,27 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+*.slxc
+*.autosave
+octave-workspace
+
+# Generated figures
+*.fig
+*.png
+*.jpg
+*.pdf
+!docs/*.pdf
+
+# MATLAB project files
+*.prj
+*.mlapp
+*.mlx
+
+# Simulink
+*.slx.r*
+*.mdl.r*
+
+# OS files
+.DS_Store
+Thumbs.db
