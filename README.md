@@ -152,16 +152,3 @@ The planner includes 30 common Indian food items:
 | Proteins (NV)   | Chicken Breast, Tuna Fish, Mutton, Eggs |
 | Dairy           | Milk, Yogurt, Cheese |
 | Nuts & Seeds    | Almonds, Groundnuts |
-
----
-
-## 👤 Author
-
-**Yash Raj**  
-Project inspired by the original work from [DEV0180/CV_Project](https://github.com/DEV0180/CV_Project/tree/main/DieteryPlanner)
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
